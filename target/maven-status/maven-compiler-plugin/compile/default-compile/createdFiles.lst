@@ -1,0 +1,10 @@
+com\baozistore\baozi_store\BaoziStoreApplication.class
+com\baozistore\baozi_store\model\Pedido.class
+com\baozistore\baozi_store\repository\ClienteRepository.class
+com\baozistore\baozi_store\controller\ClienteController.class
+com\baozistore\baozi_store\controller\ProdutoController.class
+com\baozistore\baozi_store\model\Cliente.class
+com\baozistore\baozi_store\model\Produto.class
+com\baozistore\baozi_store\controller\PedidoController.class
+com\baozistore\baozi_store\repository\PedidoRepository.class
+com\baozistore\baozi_store\repository\ProdutoRepository.class
